@@ -1,0 +1,32 @@
+@Lab12_Dyachenko_HostAddress = http://localhost:5215
+
+GET {{Lab12_Dyachenko_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+@Lab12_Dyachenko_HostAddress = https://localhost:7012
+
+### 1. Добавить новый товар (POST)
+POST {{Lab12_Dyachenko_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Wireless Mouse",
+  "price": 45.50,
+  "categoryId": 1
+}
+
+### 2. Обновить товар с Id = 4 (PUT)
+PUT {{Lab12_Dyachenko_HostAddress}}/api/products/4
+Content-Type: application/json
+
+{
+  "id": 4,
+  "name": "Gaming Mouse",
+  "price": 60.00,
+  "categoryId": 1
+}
+
+### 3. Удалить товар с Id = 4 (DELETE)
+DELETE {{Lab12_Dyachenko_HostAddress}}/api/products/4
